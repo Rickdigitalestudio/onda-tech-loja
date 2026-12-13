@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf8"/><stop offset=".58" stop-color="#ffe9d2"/><stop offset="1" stop-color="#10243e"/></linearGradient>
+<linearGradient id="orange" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f97316"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="#f97316" stop-opacity=".5"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="900" cy="300" r="300" fill="url(#glow)"/>
+<path d="M900 78c118 0 205 92 198 205-6 108-92 196-205 200-110 4-200-84-202-194C689 176 788 78 900 78z" fill="url(#orange)" opacity=".95"/>
+<ellipse cx="897" cy="502" rx="150" ry="30" fill="#d9bd93"/>
+<g transform="translate(712,92) scale(1.04)">
+<path d="M70 238v-58a110 110 0 0 1 220 0v58" fill="none" stroke="#17283f" stroke-width="32" stroke-linecap="round"/>
+<path d="M70 238v-58a110 110 0 0 1 220 0v58" fill="none" stroke="url(#orange)" stroke-width="8" stroke-linecap="round"/>
+<rect x="36" y="220" width="70" height="96" rx="34" fill="#17283f"/>
+<rect x="254" y="220" width="70" height="96" rx="34" fill="#17283f"/>
+<rect x="51" y="235" width="40" height="66" rx="20" fill="#0c1a2e"/>
+<rect x="269" y="235" width="40" height="66" rx="20" fill="#0c1a2e"/>
+<path d="M52 252q19-14 38 0M270 252q19-14 38 0" fill="none" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+<circle cx="71" cy="282" r="9" fill="none" stroke="#fb923c" stroke-width="4"/>
+<circle cx="289" cy="282" r="9" fill="none" stroke="#fb923c" stroke-width="4"/>
+</g>
+<rect x="72" y="78" width="196" height="38" rx="19" fill="none" stroke="#f97316" stroke-opacity=".7"/>
+<text x="170" y="103" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="800" letter-spacing="3" fill="#c2410c">LOJA · NOVO</text>
+<text x="72" y="218" font-family="Sora,Arial,sans-serif" font-size="76" font-weight="800" fill="#10243e">Onda Tech</text>
+<text x="72" y="296" font-family="Sora,Arial,sans-serif" font-size="56" font-weight="800" fill="url(#orange)">Áudio &amp; tecnologia</text>
+<text x="74" y="356" font-family="Inter,Arial,sans-serif" font-size="27" fill="#66788f">Loja conceito com slides, categorias,</text>
+<text x="74" y="394" font-family="Inter,Arial,sans-serif" font-size="27" fill="#66788f">favoritos e sacola funcionais.</text>
+<rect x="72" y="442" width="330" height="58" rx="29" fill="url(#orange)"/>
+<text x="237" y="479" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800" fill="#ffffff">Explorar a loja →</text>
+<text x="74" y="566" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700" fill="#8a7a63">Estúdio Rick Digital — Sites que Vendem · conceito/demo</text>
+</svg>

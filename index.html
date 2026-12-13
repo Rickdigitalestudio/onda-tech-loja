@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onda Tech — Áudio e tecnologia | Estúdio Rick Digital</title>
+<meta name="description" content="Onda Tech: loja clara de áudio e tecnologia com hero em slides, categorias que filtram a vitrine, favoritos, busca, ordenação e sacola funcional. Projeto do Estúdio Rick Digital — Sites que Vendem.">
+<link rel="canonical" href="https://rickdigitalestudio.github.io/onda-tech-loja/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Onda Tech">
+<meta property="og:title" content="Onda Tech — Áudio e tecnologia ">
+<meta property="og:description" content="Loja creme/marinha/laranja com slides, categorias filtráveis, favoritos e sacola funcionais. Projeto do Estúdio Rick Digital.">
+<meta property="og:url" content="https://rickdigitalestudio.github.io/onda-tech-loja/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Onda Tech — Áudio e tecnologia ">
+<meta name="twitter:description" content="Navegue nos slides, filtre por categoria, favorite e monte a sacola. do Estúdio Rick Digital.">
+<meta name="twitter:image" content="https://rickdigitalestudio.github.io/onda-tech-loja/cover.svg">
+<meta name="theme-color" content="#10243e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310243e'/%3E%3Cpath d='M8 40c8-16 16-16 24 0s16 16 24 0' fill='none' stroke='%23f97316' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#10243e;--navy2:#0a1830;--orange:#f97316;--orange2:#fb923c;--cream:#fff8ef;--panel:#fff;--ink:#17283f;--muted:#66788f;--line:#f0e2cf;--lime:#16a34a;--radius:22px;--shadow:0 22px 50px rgba(16,36,62,.13)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(880px 470px at 90% -6%,rgba(249,115,22,.16),transparent 60%),radial-gradient(720px 420px at -12% 16%,rgba(16,36,62,.08),transparent 55%),var(--cream);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}svg{display:block}
+:focus-visible{outline:3px solid rgba(249,115,22,.6);outline-offset:2px;border-radius:8px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.demo-bar{background:linear-gradient(90deg,var(--navy),#1d3d66,var(--orange));color:#fff;text-align:center;font-size:.8rem;font-weight:700;padding:8px 14px}
+header{position:sticky;top:0;z-index:40;backdrop-filter:blur(14px);background:rgba(255,248,239,.9);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;padding:13px 0}
+.logo{display:flex;align-items:center;gap:11px;font-family:Sora,sans-serif;font-weight:800;font-size:1.14rem;letter-spacing:-.02em;color:var(--navy)}
+.logo.mark{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--navy),#1d3d66);display:grid;place-items:center;box-shadow:0 10px 24px rgba(16,36,62,.3)}
+.logo small{display:block;font-family:Inter,sans-serif;font-size:.6rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--orange)}
+.nav nav{display:flex;gap:20px;margin-left:auto;font-size:.92rem;font-weight:700;color:var(--muted)}
+.nav nav a{position:relative;padding:4px 0}.nav nav a:hover{color:var(--navy)}
+.nav nav a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;border-radius:99px;background:linear-gradient(90deg,var(--orange),var(--orange2));transition:width.3s}
+.nav nav a:hover::after{width:100%}
+.icon-btn{position:relative;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;font-size:1.05rem;color:var(--navy);transition:transform.2s,border-color.2s}
+.icon-btn:hover{transform:translateY(-2px);border-color:var(--orange2)}
+.icon-btn.count{position:absolute;top:-5px;right:-5px;background:var(--orange);color:#fff;min-width:20px;height:20px;border-radius:99px;display:grid;place-items:center;font-size:.68rem;font-weight:800;padding:0 5px}
+.bag-btn{position:relative;display:flex;align-items:center;gap:8px;background:linear-gradient(90deg,var(--orange),var(--orange2));color:#fff;font-weight:800;padding:11px 19px;border-radius:99px;box-shadow:0 12px 28px rgba(249,115,22,.38);transition:transform.2s}
+.bag-btn:hover{transform:translateY(-2px)}
+.bag-btn.count{background:#fff;color:#c2410c;min-width:22px;height:22px;border-radius:99px;display:grid;place-items:center;font-size:.75rem;padding:0 5px}
+/* Hero slides */
+.hero{position:relative;margin:26px 0 8px;border-radius:30px;overflow:hidden;background:linear-gradient(105deg,#fffdf8 42%,#ffe9d2 68%,var(--navy) 68.2%);border:1px solid var(--line);box-shadow:var(--shadow)}
+.hero::before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,.5),rgba(249,115,22,.12) 62%,transparent 70%);right:4%;top:-190px;pointer-events:none}
+.slide{display:grid;grid-template-columns:1.02fr.98fr;gap:30px;align-items:center;padding:52px 58px 58px;position:relative;min-height:470px}
+.slide-copy{animation:slideIn.55s cubic-bezier(.2,.8,.2,1)}
+@keyframes slideIn{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:#fff;padding:7px 14px;border-radius:99px;font-size:.73rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#c2410c;box-shadow:0 8px 20px rgba(16,36,62,.07)}
+h1{font-family:Sora,sans-serif;font-size:clamp(2.25rem,5vw,3.9rem);line-height:1.04;letter-spacing:-.03em;margin:18px 0 14px;color:var(--navy)}
+h1.grad{background:linear-gradient(90deg,var(--orange),var(--orange2),#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:220% 100%;animation:gradmove 6s ease-in-out infinite}
+@keyframes gradmove{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.lead{color:var(--muted);font-size:1.05rem;line-height:1.65;max-width:31rem}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 28px}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:800;padding:14px 25px;border-radius:99px;transition:transform.2s,box-shadow.2s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.98)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-110%);transition:transform.65s}
+.btn:hover::after{transform:translateX(110%)}
+.btn-primary{background:linear-gradient(90deg,var(--orange),var(--orange2));color:#fff;box-shadow:0 14px 32px rgba(249,115,22,.38)}
+.btn-ghost{border:1px solid var(--line);background:#fff;color:var(--navy)}
+.hero-perks{display:flex;gap:22px;flex-wrap:wrap;font-size:.82rem;font-weight:700;color:var(--navy)}
+.hero-perks span{display:flex;align-items:center;gap:8px}
+.hero-perks i{font-style:normal;width:34px;height:34px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--orange)}
+.stage{position:relative;display:grid;place-items:center;transform-style:preserve-3d;will-change:transform;min-height:360px}
+.blob{position:absolute;width:min(88%,430px);aspect-ratio:1;border-radius:46% 54% 58% 42%/48% 44% 56% 52%;background:linear-gradient(145deg,var(--orange2),var(--orange) 60%,#ea580c);box-shadow:0 36px 70px rgba(234,88,12,.42),inset 0 -26px 44px rgba(124,45,18,.35),inset 0 22px 36px rgba(255,255,255,.35);animation:blobMorph 9s ease-in-out infinite}
+@keyframes blobMorph{0%,100%{border-radius:46% 54% 58% 42%/48% 44% 56% 52%}50%{border-radius:56% 44% 44% 56%/42% 58% 42% 58%}}
+.pedestal{position:absolute;bottom:26px;width:62%;height:52px;border-radius:50%;background:radial-gradient(ellipse at 50% 32%,#f5e6cf,#d9bd93 70%,#b99568);box-shadow:0 20px 34px rgba(16,36,62,.35)}
+.stage.art{width:min(82%,400px);position:relative;z-index:2;filter:drop-shadow(0 34px 38px rgba(16,36,62,.42));animation:floaty 5.5s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+.stage-tag{position:absolute;top:6px;left:4px;background:rgba(255,255,255,.94);border:1px solid var(--line);padding:7px 13px;border-radius:99px;font-size:.72rem;font-weight:800;color:#c2410c;z-index:3;box-shadow:0 12px 26px rgba(16,36,62,.14)}
+.stage-price{position:absolute;right:2px;bottom:52px;background:var(--navy);border-radius:16px;padding:10px 15px;text-align:right;color:#fff;z-index:3;box-shadow:0 16px 32px rgba(16,36,62,.35)}
+.stage-price small{display:block;color:#f5c99b;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.stage-price b{font-family:Sora,sans-serif;font-size:1.26rem}
+.slide-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid var(--line);color:var(--navy);font-size:1.25rem;font-weight:800;display:grid;place-items:center;box-shadow:0 14px 30px rgba(16,36,62,.18);transition:transform.2s,background.2s,color.2s}
+.slide-arrow:hover{background:var(--orange);color:#fff;transform:translateY(-50%) scale(1.07)}
+.slide-prev{left:16px}.slide-next{right:16px}
+.slide-dots{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);display:flex;gap:8px;z-index:5}
+.slide-dots button{width:11px;height:11px;border-radius:99px;background:rgba(16,36,62,.28);transition:all.3s;padding:0}
+.slide-dots button.active{width:32px;background:linear-gradient(90deg,var(--orange),var(--orange2))}
+section{padding:42px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:22px}
+.sec-head h2{font-family:Sora,sans-serif;font-size:clamp(1.6rem,3.4vw,2.3rem);letter-spacing:-.02em;color:var(--navy)}
+.sec-head p{color:var(--muted);margin-top:6px;max-width:38rem;line-height:1.6}
+.kicker{font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#c2410c;margin-bottom:8px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.cat-card{border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:18px;text-align:left;box-shadow:0 12px 28px rgba(16,36,62,.06);transition:transform.25s,border-color.25s,box-shadow.25s;position:relative;overflow:hidden}
+.cat-card::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(251,146,60,.18) 50%,transparent 65%);transform:translateX(-110%);transition:transform.7s;pointer-events:none}
+.cat-card:hover{transform:translateY(-5px);border-color:rgba(251,146,60,.7);box-shadow:0 24px 44px rgba(16,36,62,.13)}
+.cat-card:hover::after{transform:translateX(110%)}
+.cat-card.active{border-color:var(--orange);box-shadow:0 0 0 2px var(--orange) inset,0 20px 40px rgba(249,115,22,.2)}
+.cat-card.art{border-radius:16px;background:radial-gradient(190px 130px at 50% 42%,rgba(251,146,60,.34),transparent 72%),#fff3e2;padding:12px;margin-bottom:13px}
+.cat-card.art svg{width:100%;height:auto;max-height:128px;transition:transform.45s cubic-bezier(.2,.8,.2,1)}
+.cat-card:hover.art svg{transform:translateY(-6px) rotate(-2deg) scale(1.05)}
+.cat-card b{font-family:Sora,sans-serif;color:var(--navy);display:block;font-size:1rem}
+.cat-card span{font-size:.82rem;color:var(--muted);line-height:1.5;display:block;margin-top:4px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+.chip{border:1px solid var(--line);background:#fff;padding:9px 17px;border-radius:99px;font-weight:700;font-size:.88rem;color:var(--muted);transition:all.22s}
+.chip:hover{transform:translateY(-1px);border-color:var(--orange2);color:var(--navy)}
+.chip.active{background:linear-gradient(90deg,var(--orange),var(--orange2));color:#fff;border-color:transparent;box-shadow:0 10px 24px rgba(249,115,22,.35)}
+.filters select,.filters input{background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:10px 16px;font:inherit;font-size:.88rem}
+.filters input{min-width:200px}.filters.spacer{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.prod{border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;transition:transform.25s,border-color.25s,box-shadow.25s;transform-style:preserve-3d;position:relative;overflow:hidden;box-shadow:0 12px 28px rgba(16,36,62,.06)}
+.prod::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(251,146,60,.15) 50%,transparent 65%);transform:translateX(-110%);transition:transform.7s;pointer-events:none}
+.prod:hover{border-color:rgba(251,146,60,.7);box-shadow:0 28px 54px rgba(16,36,62,.15)}
+.prod:hover::after{transform:translateX(110%)}
+.prod.art{border-radius:16px;background:radial-gradient(200px 140px at 50% 40%,rgba(251,146,60,.3),transparent 72%),#fff3e2;padding:14px;margin-bottom:14px;position:relative}
+.prod.art svg{width:100%;height:auto;max-height:170px;transition:transform.45s cubic-bezier(.2,.8,.2,1)}
+.prod:hover.art svg{transform:translateY(-7px) rotate(-2deg) scale(1.045)}
+.off{position:absolute;top:10px;left:10px;background:var(--orange);color:#fff;font-size:.7rem;font-weight:900;padding:5px 10px;border-radius:99px;z-index:2}
+.fav{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:1.02rem;color:#b6c2d2;z-index:2;transition:transform.2s,color.2s,border-color.2s}
+.fav:hover{transform:scale(1.12)}
+.fav.on{color:#e11d48;border-color:#fda4af;background:#fff1f2;animation:heartPop.35s}
+@keyframes heartPop{0%{transform:scale(.8)}55%{transform:scale(1.28)}100%{transform:scale(1)}}
+.prod.cat{font-size:.68rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#c2410c}
+.prod h3{font-family:Sora,sans-serif;font-size:1.02rem;margin:5px 0 4px;color:var(--navy)}
+.prod.spec{font-size:.8rem;color:var(--muted);line-height:1.55;flex:1}
+.prod.price{font-family:Sora,sans-serif;font-size:1.22rem;margin:12px 0 2px;color:var(--navy)}
+.prod.price s{font-size:.82rem;color:var(--muted);font-family:Inter,sans-serif;margin-left:7px}
+.prod.inst{font-size:.76rem;color:var(--lime);font-weight:800;margin-bottom:13px}
+.add{width:100%;background:linear-gradient(90deg,var(--orange),var(--orange2));color:#fff;font-weight:800;border-radius:13px;padding:12px 10px;font-size:.9rem;transition:all.22s}
+.add:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(249,115,22,.42)}.add:active{transform:scale(.97)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);border:1.5px dashed var(--line);border-radius:var(--radius);padding:44px 20px;background:#fff}
+.deal{position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(105deg,var(--navy2),var(--navy) 52%,var(--orange) 135%);color:#fff;padding:36px;display:grid;grid-template-columns:1.15fr.85fr;gap:24px;align-items:center;box-shadow:var(--shadow)}
+.deal::before{content:"";position:absolute;width:540px;height:540px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,.55),transparent 65%);right:-150px;top:-240px}
+.deal::after{content:"";position:absolute;left:0;right:0;bottom:-46px;height:96px;background:radial-gradient(ellipse 60% 100% at 30% 100%,rgba(251,146,60,.4),transparent 70%)}
+.deal h2{font-family:Sora,sans-serif;font-size:clamp(1.6rem,3.4vw,2.45rem);letter-spacing:-.02em;position:relative;z-index:1}
+.deal h2 em{font-style:normal;color:var(--orange2)}
+.deal p{color:#d7e3f2;line-height:1.65;margin:10px 0 20px;max-width:31rem;position:relative;z-index:1}
+.deal.art{position:relative;z-index:1;filter:drop-shadow(0 26px 34px rgba(0,0,0,.42));animation:floaty 6s ease-in-out infinite}
+.deal.btn{background:#fff;color:#c2410c;z-index:1}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.trust div{border:1px solid var(--line);border-radius:18px;padding:18px;background:#fff;transition:transform.25s,border-color.25s}
+.trust div:hover{transform:translateY(-4px);border-color:rgba(251,146,60,.7)}
+.trust b{display:block;font-family:Sora,sans-serif;margin-bottom:5px;color:var(--navy)}
+.trust span{font-size:.84rem;color:var(--muted);line-height:1.55}
+footer{background:linear-gradient(160deg,var(--navy2),var(--navy));color:#c9d8ec;padding:44px 0 50px;font-size:.9rem;line-height:1.75;margin-top:28px;position:relative;overflow:hidden}
+footer::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,.4),transparent 65%);right:-140px;bottom:-230px}
+footer b{color:#fff}footer a{color:var(--orange2);font-weight:700}
+.foot-grid{display:grid;grid-template-columns:1.3fr.7fr;gap:28px;position:relative}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(415px,94vw);background:#fff;border-left:1px solid var(--line);z-index:60;transform:translateX(105%);transition:transform.38s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;box-shadow:-30px 0 70px rgba(16,36,62,.3)}
+.drawer.open{transform:none}
+.scrim{position:fixed;inset:0;background:rgba(10,24,48,.55);z-index:55;opacity:0;pointer-events:none;transition:opacity.3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:20px;border-bottom:1px solid var(--line)}
+.drawer-head h3{font-family:Sora,sans-serif;color:var(--navy)}
+.x{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);font-size:1.05rem;transition:transform.25s;background:#fff}
+.x:hover{transform:rotate(90deg)}
+.drawer-items{flex:1;overflow:auto;padding:16px 20px;display:grid;gap:12px;align-content:start}
+.bag-item{display:grid;grid-template-columns:64px 1fr auto;gap:12px;border:1px solid var(--line);border-radius:15px;padding:11px;background:#fffaf2;animation:pop.35s}
+@keyframes pop{from{opacity:0;transform:scale(.96) translateY(8px)}to{opacity:1;transform:none}}
+.bag-item.thumb{border-radius:11px;background:#fff3e2;padding:6px}
+.bag-item.thumb svg{max-height:56px;width:100%}
+.bag-item b{font-size:.88rem;display:block;line-height:1.35;color:var(--navy)}
+.bag-item span{font-size:.76rem;color:var(--muted)}
+.qty{display:flex;align-items:center;gap:9px;margin-top:7px}
+.qty button{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);font-weight:800;background:#fff}
+.remove{color:#dc2626;font-size:.76rem;font-weight:700;margin-top:6px}
+.drawer-foot{padding:18px 20px;border-top:1px solid var(--line);display:grid;gap:8px;font-size:.92rem;color:var(--muted)}
+.drawer-foot div{display:flex;justify-content:space-between}
+.drawer-foot.total{color:var(--navy);font-family:Sora,sans-serif;font-size:1.2rem}
+.drawer-foot.total b{color:#c2410c}
+.checkout{background:linear-gradient(90deg,#16a34a,#22c55e);color:#fff;font-weight:900;padding:15px;border-radius:14px;text-align:center;margin-top:8px;box-shadow:0 12px 26px rgba(22,163,74,.35)}
+.note{font-size:.78rem;color:var(--muted);line-height:1.55;margin-top:10px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);background:var(--navy);color:#fff;font-weight:800;padding:13px 22px;border-radius:99px;z-index:70;transition:transform.35s;box-shadow:0 18px 44px rgba(16,36,62,.42);max-width:92vw;text-align:center}
+.toast.on{transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity.7s,transform.7s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:1020px){.slide{grid-template-columns:1fr;padding:42px 52px 62px}.hero{background:linear-gradient(170deg,#fffdf8 52%,#ffe9d2 78%,var(--navy) 130%)}.grid,.cats{grid-template-columns:repeat(2,1fr)}.deal{grid-template-columns:1fr}.trust{grid-template-columns:repeat(2,1fr)}.nav nav{display:none}.foot-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.grid,.cats{grid-template-columns:1fr 1fr;gap:11px}.prod{padding:13px}.trust{grid-template-columns:1fr}.filters.spacer{margin-left:0}.slide{padding:34px 20px 58px}.slide-arrow{width:40px;height:40px}.slide-prev{left:8px}.slide-next{right:8px}.deal{padding:25px}.hero-perks{gap:13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* === Elevação premium Lote C === */
+html{scroll-behavior:smooth}body{overflow-x:hidden}img{max-width:100%}
+header{transition:box-shadow .35s ease,background .35s ease}header.px-scrolled{box-shadow:0 14px 38px rgba(2,12,32,.20);backdrop-filter:blur(18px) saturate(1.25)}
+.hero>*{animation:pxUp .9s cubic-bezier(.22,1,.36,1) both}.hero>*:nth-child(2){animation-delay:.14s}.hero>*:nth-child(3){animation-delay:.26s}
+@keyframes pxUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes pxCard{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
+.reveal{transition:opacity .85s cubic-bezier(.22,1,.36,1),transform .85s cubic-bezier(.22,1,.36,1)}
+.prod,.cabin,.cat-card,.card,.widget{transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s ease}
+.prod,.cabin{animation:pxCard .7s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--pxd,0)*70ms)}
+@media(hover:hover){.prod:hover,.cabin:hover,.cat-card:hover{transform:translateY(-7px);box-shadow:0 26px 50px rgba(2,12,32,.20)}.prod:hover .px-img,.cabin:hover .px-img,.px-fig:hover img{transform:scale(1.07)}}
+.px-art{padding:0!important;overflow:hidden}.px-img{display:block;width:100%;height:210px;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.btn,button,.chip,.opt{transition:transform .25s ease,box-shadow .25s ease,background .25s ease,border-color .25s ease}
+.btn:active,button:active{transform:scale(.97)}.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.38) 50%,transparent 68%);transform:translateX(-130%);transition:transform .65s ease;pointer-events:none}
+@media(hover:hover){.btn:hover::after{transform:translateX(130%)}.btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(2,12,32,.22)}}
+:focus-visible{outline:3px solid #38bdf8;outline-offset:3px;border-radius:8px}
+.chip,.add,.kit-btn,.bag-btn,.fav-btn,.cta-btn,.reserve-btn{min-height:42px}
+.stage:has(.px-hero){min-height:340px}@media(max-width:640px){.stage:has(.px-hero){min-height:270px}}.stage .px-hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;will-change:transform}
+.stage::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(3,10,28,.06),rgba(3,10,28,.38));pointer-events:none}
+.stage-tag,.stage-badge,.stage-price,.spec-chip,.float-chip,.stage-note{z-index:3}
+.px-sec{padding:54px 0 8px}.px-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.px-fig{margin:0;border-radius:20px;overflow:hidden;position:relative;box-shadow:0 18px 40px rgba(2,12,32,.16)}
+.px-fig img{display:block;width:100%;height:240px;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.px-fig figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 13px;color:#fff;font-weight:700;font-size:.92rem;background:linear-gradient(transparent,rgba(2,10,26,.78))}
+.px-quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.px-quote{border:1px solid rgba(120,140,180,.28);border-radius:20px;padding:20px;background:rgba(127,150,200,.07)}
+.px-quote .stars{color:#f59e0b;letter-spacing:2px}.px-quote p{margin:10px 0;line-height:1.55}.px-quote b{display:block}.px-quote span{opacity:.72;font-size:.88rem}
+.px-info{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.px-info>div{border:1px solid rgba(120,140,180,.28);border-radius:20px;padding:18px;background:rgba(127,150,200,.07);line-height:1.5}
+.px-info b{display:block;margin-bottom:6px}.px-info span{opacity:.85;font-size:.94rem}
+@media(max-width:820px){.px-gallery,.px-quotes{grid-template-columns:1fr}.px-info{grid-template-columns:1fr 1fr}.px-fig img{height:210px}.px-img{height:190px}}
+@media(max-width:430px){.px-info{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero>*,.prod,.cabin{animation:none}.px-img,.px-fig img,.prod,.cabin,.cat-card,.btn::after{transition:none}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap nav">
+<a class="logo" href="#topo" aria-label="Onda Tech"><span class="mark"><svg width="24" height="24" viewBox="0 0 64 64" aria-hidden="true"><path d="M6 40c9-18 17-18 26 0s17 18 26 0" fill="none" stroke="#fb923c" stroke-width="7" stroke-linecap="round"/></svg></span><span>Onda Tech<small>Áudio</small></span></a>
+<nav aria-label="Principal"><a href="#categorias">Categorias</a><a href="#vitrine">Destaques</a><a href="#oferta">Oferta</a></nav>
+<button class="icon-btn" id="favBtn" type="button" aria-label="Ver favoritos">♥<span class="count" id="favCount">0</span></button>
+<button class="bag-btn" id="openBag" type="button">Sacola <span class="count" id="bagCount">0</span></button>
+</div></header>
+
+<main id="topo" class="wrap">
+<div class="hero" id="hero">
+<div class="slide" id="slideBox" aria-live="polite"></div>
+<button class="slide-arrow slide-prev" id="slidePrev" type="button" aria-label="Slide anterior">‹</button>
+<button class="slide-arrow slide-next" id="slideNext" type="button" aria-label="Próximo slide">›</button>
+<div class="slide-dots" id="slideDots" role="tablist" aria-label="Escolher slide"></div>
+</div>
+
+<section id="categorias" class="reveal">
+<div class="sec-head"><div><p class="kicker">Nossas categorias</p><h2>Explore os universos</h2><p>Toque numa categoria e a vitrine filtra na hora. Preços à vista e parcelados, sem letra miúda.</p></div></div>
+<div class="cats" id="cats"></div>
+</section>
+
+<section id="vitrine" class="reveal">
+<div class="sec-head"><div><p class="kicker">Produtos em destaque</p><h2>Os queridinhos da onda</h2><p>Busque pelo nome (sem precisar de acento), ordene por preço ou bateria e toque no coração para favoritar.</p></div></div>
+<div class="filters" id="filters">
+<button class="chip active" type="button" data-filter="todos">Todos</button>
+<button class="chip" type="button" data-filter="headphones">Headphones</button>
+<button class="chip" type="button" data-filter="in-ear">In-ear</button>
+<button class="chip" type="button" data-filter="caixas">Caixas de som</button>
+<button class="chip" type="button" data-filter="gaming">Gaming</button>
+<button class="chip" type="button" data-filter="favoritos">♥ Favoritos</button>
+<span class="spacer"><input id="search" type="search" placeholder="Buscar produto…" aria-label="Buscar produto">
+<select id="sort" aria-label="Ordenar"><option value="relevancia">Relevância</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option><option value="bateria">Maior bateria</option></select></span>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section id="oferta" class="reveal"><div class="deal">
+<div><p class="kicker" style="color:var(--orange2)">Oferta especial </p>
+<h2>Frete grátis <em>a partir de R$ 399</em></h2>
+<p>Monte a sacola nesta página e veja o frete zerar ao passar de R$ 399. Sem promessa escondida: é um do Estúdio Rick Digital.</p>
+<a class="btn" href="#vitrine">Ver destaques →</a></div>
+<div class="art" id="dealArt" role="img" aria-label="Ilustração de caixa de som em oferta "></div>
+</div></section>
+
+<section class="reveal"><div class="trust">
+<div><b>Produtos </b><span>Produtos originais, com nota e garantia.</span></div>
+<div><b>Entrega para todo o Brasil</b><span>Frete grátis acima de R$ 399 na sacola.</span></div>
+<div><b>Troca fácil</b><span>30 dias para trocar na loja.</span></div>
+<div><b>Suporte no WhatsApp</b><span>Fale com o Estúdio Rick Digital: (11) 98942-6415.</span></div>
+</div></section>
+<section class="reveal px-sec"><div class="sec-head"><div><p class="kicker">Som de verdade</p><h2>Quem ouviu, aprovou</h2></div></div><div class="px-gallery"><figure class="px-fig"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80" alt="Headphone sobre fundo amarelo em foto de produto" loading="lazy" width="900" height="600"><figcaption>Cancelamento de ruído</figcaption></figure><figure class="px-fig"><img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=900&q=80" alt="Fones sem fio com estojo de carga" loading="lazy" width="900" height="600"><figcaption>Liberdade sem fio</figcaption></figure><figure class="px-fig"><img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=900&q=80" alt="Caixa de som inteligente sobre móvel da sala" loading="lazy" width="900" height="600"><figcaption>Som para a casa toda</figcaption></figure></div><div class="px-quotes"><article class="px-quote"><div class="stars" aria-label="Avaliação 5 de 5">★★★★★</div><p>“O Onda Max cala o barulho do metrô e a bateria passa da semana. Melhor compra do ano.”</p><b>Rafael Teixeira</b><span>São Paulo · SP</span></article><article class="px-quote"><div class="stars" aria-label="Avaliação 5 de 5">★★★★★</div><p>“Troquei o tamanho da borrachinha sem custo e o suporte respondeu em minutos.”</p><b>Camila Duarte</b><span>Curitiba · PR</span></article><article class="px-quote"><div class="stars" aria-label="Avaliação 5 de 5">★★★★★</div><p>“A caixa Festa enche a varanda inteira sem distorcer. Chegou antes do prazo.”</p><b>Bruno Sales</b><span>Fortaleza · CE</span></article></div><div class="px-info"><div><b>📍 Loja e retirada</b><span>Rua Oscar Freire, 725 — Jardins, São Paulo/SP</span></div><div><b>🕘 Horários</b><span>Seg a sáb, 10h–20h · Dom, 12h–18h</span></div><div><b>💳 Pagamento</b><span>Pix ou cartão em até 10x sem juros</span></div><div><b>🚚 Entrega e troca</b><span>Frete grátis acima de R$ 399 · 30 dias para trocar</span></div></div></section>
+</main>
+
+<footer><div class="wrap foot-grid">
+<div>
+<p><b>Onda Tech</b> — Áudio e tecnologia com entrega para todo o Brasil. Projeto de portfólio do Estúdio Rick Digital.</p>
+<p>Criado pelo <b>Estúdio Rick Digital — Sites que Vendem</b>.</p>
+</div>
+<div>
+<p>Portfólio: <a href="https://rickdigitalestudio.github.io/profissional-rickdutra/">rickdigitalestudio.github.io/profissional-rickdutra</a></p>
+<p>WhatsApp: <a href="https://wa.me/5511989426415">(11) 98942-6415</a></p>
+</div>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Sacola de compras">
+<div class="drawer-head"><h3>Sua sacola <span id="drawerCount"></span></h3><button class="x" id="closeBag" type="button" aria-label="Fechar sacola">✕</button></div>
+<div class="drawer-items" id="bagItems"></div>
+<div class="drawer-foot" id="bagFoot"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+"use strict";
+const BRL=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const PALETTES=[
+ {body:"#17283f",accent:"#f97316",pad:"#0c1a2e",glow:"#fb923c"},
+ {body:"#1d3d66",accent:"#fb923c",pad:"#12263f",glow:"#fdba74"},
+ {body:"#f8fafc",accent:"#f97316",pad:"#e2e8f0",glow:"#fb923c"},
+ {body:"#292524",accent:"#fbbf24",pad:"#1c1917",glow:"#fde68a"},
+ {body:"#164e63",accent:"#fb923c",pad:"#0c3547",glow:"#fdba74"},
+ {body:"#3b2f2f",accent:"#fb923c",pad:"#241c1c",glow:"#fdba74"},
+ {body:"#312e81",accent:"#fb923c",pad:"#1e1b4b",glow:"#fdba74"},
+ {body:"#7c2d12",accent:"#fbbf24",pad:"#431407",glow:"#fde68a"}
+];
+let uid=0;
+function headphoneSVG(p,mic){
+ const c=PALETTES[p],id="hp"+(++uid);
+ return `<svg viewBox="0 0 360 320" width="100%" role="presentation" aria-hidden="true">
+ <defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c.glow}"/><stop offset="1" stop-color="${c.accent}"/></linearGradient></defs>
+ <path d="M70 238v-58a110 110 0 0 1 220 0v58" fill="none" stroke="${c.body}" stroke-width="32" stroke-linecap="round"/>
+ <path d="M70 238v-58a110 110 0 0 1 220 0v58" fill="none" stroke="url(#${id})" stroke-width="8" stroke-linecap="round"/>
+ <rect x="36" y="220" width="70" height="96" rx="34" fill="${c.body}"/>
+ <rect x="254" y="220" width="70" height="96" rx="34" fill="${c.body}"/>
+ <rect x="51" y="235" width="40" height="66" rx="20" fill="${c.pad}"/>
+ <rect x="269" y="235" width="40" height="66" rx="20" fill="${c.pad}"/>
+ <path d="M52 252q19-14 38 0M270 252q19-14 38 0" fill="none" stroke="${c.accent}" stroke-width="5" stroke-linecap="round"/>
+ <circle cx="71" cy="282" r="9" fill="none" stroke="${c.accent}" stroke-width="4"/>
+ <circle cx="289" cy="282" r="9" fill="none" stroke="${c.accent}" stroke-width="4"/>
+ ${mic?`<path d="M292 308q-4 4-34 2l-58-6" fill="none" stroke="${c.body}" stroke-width="10" stroke-linecap="round"/><rect x="168" y="292" width="42" height="20" rx="10" fill="${c.accent}"/>`:`<path d="M148 150q11-24 22 0t22 0 22 0" fill="none" stroke="${c.accent}" stroke-width="6" stroke-linecap="round" opacity=".9"/>`}
+ </svg>`;
+}
+function budsSVG(p){
+ const c=PALETTES[p];
+ return `<svg viewBox="0 0 360 320" width="100%" role="presentation" aria-hidden="true">
+ <rect x="92" y="128" width="176" height="146" rx="44" fill="${c.body}"/>
+ <rect x="92" y="128" width="176" height="54" rx="27" fill="${c.pad}"/>
+ <circle cx="180" cy="222" r="13" fill="none" stroke="${c.accent}" stroke-width="5"/>
+ <path d="M126 134c-15-40 8-70 36-66 21 3 25 32 12 55" fill="${c.body}" stroke="${c.accent}" stroke-width="4"/>
+ <path d="M234 134c15-40-8-70-36-66-21 3-25 32-12 55" fill="${c.body}" stroke="${c.accent}" stroke-width="4"/>
+ <circle cx="146" cy="92" r="7" fill="${c.accent}"/><circle cx="214" cy="92" r="7" fill="${c.accent}"/>
+ </svg>`;
+}
+function speakerSVG(p){
+ const c=PALETTES[p],id="sp"+(++uid);
+ return `<svg viewBox="0 0 360 320" width="100%" role="presentation" aria-hidden="true">
+ <defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.glow}"/><stop offset="1" stop-color="${c.accent}"/></linearGradient></defs>
+ <rect x="112" y="42" width="136" height="238" rx="46" fill="${c.body}"/>
+ <rect x="112" y="42" width="136" height="238" rx="46" fill="none" stroke="url(#${id})" stroke-width="6"/>
+ <circle cx="180" cy="118" r="34" fill="${c.pad}"/><circle cx="180" cy="118" r="17" fill="none" stroke="${c.accent}" stroke-width="5"/>
+ <circle cx="180" cy="214" r="46" fill="${c.pad}"/><circle cx="180" cy="214" r="23" fill="none" stroke="${c.accent}" stroke-width="6"/><circle cx="180" cy="214" r="8" fill="${c.accent}"/>
+ <path d="M148 66h64" stroke="${c.accent}" stroke-width="7" stroke-linecap="round"/>
+ <path d="M66 128q-20 34 0 68M294 128q20 34 0 68" fill="none" stroke="${c.accent}" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+ </svg>`;
+}
+function soundbarSVG(p){
+ const c=PALETTES[p];
+ return `<svg viewBox="0 0 360 320" width="100%" role="presentation" aria-hidden="true">
+ <rect x="28" y="150" width="304" height="72" rx="36" fill="${c.body}"/>
+ ${[70,118,166,214,262].map(x=>`<circle cx="${x+14}" cy="186" r="19" fill="${c.pad}"/><circle cx="${x+14}" cy="186" r="8" fill="none" stroke="${c.accent}" stroke-width="4"/>`).join("")}
+ <rect x="128" y="96" width="104" height="16" rx="8" fill="${c.accent}" opacity=".85"/>
+ <path d="M96 262h168" stroke="${c.accent}" stroke-width="8" stroke-linecap="round"/>
+ <path d="M70 128q110-44 220 0" fill="none" stroke="${c.accent}" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+ </svg>`;
+}
+function artFor(kind,pal){
+ if(kind==="buds")return budsSVG(pal);
+ if(kind==="speaker")return speakerSVG(pal);
+ if(kind==="soundbar")return soundbarSVG(pal);
+ if(kind==="headset")return headphoneSVG(pal,true);
+ return headphoneSVG(pal,false);
+}
+const PRODUCTS=[
+ {id:"o1",name:"Onda Max Headphone",img:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",cat:"headphones",catLabel:"Headphones",kind:"headphone",price:899,old:1099,battery:60,pal:0,spec:"Cancelamento de ruído e almofada que abraça a orelha."},
+ {id:"o2",name:"Onda Air Buds",img:"https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=80",cat:"in-ear",catLabel:"In-ear",kind:"buds",price:429,old:529,battery:32,pal:2,spec:"True wireless com estojo de carga rápida e toque para pausar."},
+ {id:"o3",name:"Onda Festa Caixa",img:"https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80",cat:"caixas",catLabel:"Caixas de som",kind:"speaker",price:649,old:799,battery:18,pal:7,spec:"Grave encorpado para varanda, churrasco e sala cheia."},
+ {id:"o4",name:"Onda Arena Headset",img:"https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=80",cat:"gaming",catLabel:"Gaming",kind:"headset",price:549,old:679,battery:45,pal:6,spec:"Microfone removível e som espacial para jogar com o time."},
+ {id:"o5",name:"Onda Leve On-Ear",img:"https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=800&q=80",cat:"headphones",catLabel:"Headphones",kind:"headphone",price:399,old:479,battery:44,pal:1,spec:"Leve, dobrável e direto ao ponto para o trajeto diário."},
+ {id:"o6",name:"Onda Mini Buds",img:"https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=800&q=80",cat:"in-ear",catLabel:"In-ear",kind:"buds",price:279,old:349,battery:24,pal:4,spec:"Pequeno no bolso, grande no refrão.."},
+ {id:"o7",name:"Onda Cinema Soundbar",img:"https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=80",cat:"caixas",catLabel:"Caixas de som",kind:"soundbar",price:1199,old:1499,battery:0,pal:3,spec:"Diálogo claro para filme e jogo na TV da sala."},
+ {id:"o8",name:"Onda Pro Gaming",img:"https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=800&q=80",cat:"gaming",catLabel:"Gaming",kind:"headset",price:779,old:929,battery:70,pal:5,spec:"Latência baixa e bateria para maratona de partidas."}
+];
+const CATS=[
+ {id:"headphones",name:"Headphones",desc:"Over-ear e on-ear para todo dia.",kind:"headphone",pal:0},
+ {id:"in-ear",name:"In-ear",desc:"Buds sem fio para bolso e treino.",kind:"buds",pal:2},
+ {id:"caixas",name:"Caixas de som",desc:"Festa em casa e cinema na sala.",kind:"speaker",pal:7},
+ {id:"gaming",name:"Gaming",desc:"Headsets com microfone para o time.",kind:"headset",pal:6}
+];
+const SLIDES=[
+ {tag:"NOVIDADE · HEADPHONES",img:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=80",title:'O som que <span class="grad">acompanha você</span> em todo lugar',lead:"Headphone com cancelamento de ruído, bateria longa e acabamento marinha/laranja. Navegue pelos slides e monte a sacola.",kind:"headphone",pal:0,price:899,cta:"Ver headphones",filter:"headphones"},
+ {tag:"IN-EAR · SEM FIO",img:"https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=1200&q=80",title:'Liberdade <span class="grad">sem fio,</span> refrão sem pausa',lead:"Buds leves, com estojo de carga rápida e toque para controlar a música. Favorite os seus e compare na vitrine.",kind:"buds",pal:2,price:429,cta:"Ver in-ear",filter:"in-ear"},
+ {tag:"CAIXAS · FESTA",img:"https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1200&q=80",title:'Grave que <span class="grad">enche a casa</span> inteira',lead:"Caixa de som para varanda e sala cheia, com frete grátis a partir de R$ 399 na sua sacola.",kind:"speaker",pal:7,price:649,cta:"Ver caixas de som",filter:"caixas"}
+];
+const state={filter:"todos",query:"",sort:"relevancia",favs:new Set(),bag:[],slide:0};
+const $=id=>document.getElementById(id);
+let toastTimer;
+function toast(msg){const t=$("toast");t.textContent=msg;t.classList.add("on");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("on"),2600);}
+/* Hero slides */
+function renderSlide(){
+ const s=SLIDES[state.slide];
+ $("slideBox").innerHTML=`
+ <div class="slide-copy">
+ <span class="eyebrow">● ${s.tag}</span>
+ <h1>${s.title}</h1>
+ <p class="lead">Headphones, buds e caixas de som para acompanhar o seu dia — do treino ao cinema em casa. Favorite, monte a sacola e receba com frete grátis a partir de R$ 399.</p>
+ <div class="hero-ctas"><button type="button" class="btn btn-primary" data-slide-cta="${s.filter}">${s.cta} →</button><a class="btn btn-ghost" href="#categorias">Explorar categorias</a></div>
+ <div class="hero-perks"><span><i>➜</i> Entrega para todo o Brasil</span><span><i>✓</i> Compra segura</span><span><i>☎</i> Suporte no WhatsApp</span></div>
+ </div>
+ <div class="stage" id="stage"><img class="px-hero" src="${s.img}" alt="Foto do produto em destaque" width="1200" height="800">
+ <span class="blob" aria-hidden="true"></span><span class="pedestal" aria-hidden="true"></span>
+ <span class="stage-tag">${s.tag}</span>
+ <div class="art" role="img" aria-label="Ilustração do produto em destaque">${artFor(s.kind,s.pal)}</div>
+ <div class="stage-price"><small>A partir de</small><b>${BRL(s.price)}</b></div>
+ </div>`;
+ $("slideDots").innerHTML=SLIDES.map((_,i)=>`<button type="button" data-dot="${i}" class="${i===state.slide?"active":""}" aria-label="Ir para o slide ${i+1}"></button>`).join("");
+ document.querySelectorAll("[data-dot]").forEach(d=>d.onclick=()=>goSlide(+d.dataset.dot));
+ document.querySelectorAll("[data-slide-cta]").forEach(b=>b.onclick=()=>setFilter(b.dataset.slideCta,true));
+ attachStageTilt();
+}
+function goSlide(i){state.slide=(i+SLIDES.length)%SLIDES.length;renderSlide();restartAuto();}
+$("slidePrev").onclick=()=>goSlide(state.slide-1);
+$("slideNext").onclick=()=>goSlide(state.slide+1);
+const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let autoTimer=null;
+function restartAuto(){
+ clearInterval(autoTimer);
+ if(reduced)return;
+ autoTimer=setInterval(()=>{state.slide=(state.slide+1)%SLIDES.length;renderSlide();},6500);
+}
+$("hero").addEventListener("mouseenter",()=>clearInterval(autoTimer));
+$("hero").addEventListener("mouseleave",restartAuto);
+/* Categorias + vitrine */
+$("cats").innerHTML=CATS.map(c=>`<button type="button" class="cat-card tilt" data-cat="${c.id}"><span class="art">${artFor(c.kind,c.pal)}</span><b>${c.name}</b><span>${c.desc}</span></button>`).join("");
+$("dealArt").innerHTML='<img class="px-img" src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80" alt="Microfone e fones em estúdio de gravação" loading="lazy" width="900" height="600">';$("dealArt").classList.add("px-art");
+function setFilter(f,scroll){
+ state.filter=f;syncChips();renderGrid();
+ if(scroll)document.getElementById("vitrine").scrollIntoView({behavior:"smooth"});
+}
+document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>setFilter(b.dataset.cat,true));
+$("favBtn").onclick=()=>setFilter("favoritos",true);
+function visibleProducts(){
+ let list=PRODUCTS.filter(p=>{
+ const catOk=state.filter==="todos"||(state.filter==="favoritos"?state.favs.has(p.id):p.cat===state.filter);
+ return catOk&&norm(p.name+" "+p.catLabel+" "+p.spec).includes(norm(state.query));
+ });
+ if(state.sort==="menor")list=[...list].sort((a,b)=>a.price-b.price);
+ if(state.sort==="maior")list=[...list].sort((a,b)=>b.price-a.price);
+ if(state.sort==="bateria")list=[...list].sort((a,b)=>b.battery-a.battery);
+ return list;
+}
+function renderGrid(){
+ const list=visibleProducts();
+ $("grid").innerHTML=list.length?list.map(p=>{
+ const off=Math.round((1-p.price/p.old)*100),fav=state.favs.has(p.id);
+ return `<article class="prod tilt"><div class="art"><span class="off">−${off}% </span>
+ <button type="button" class="fav ${fav?"on":""}" data-fav="${p.id}" aria-label="${fav?"Remover dos favoritos":"Favoritar"} ${p.name}" aria-pressed="${fav}">♥</button>
+ <img class="px-img" src="${p.img}" alt="${p.name} em foto de produto" loading="lazy" width="640" height="420"></div>
+ <span class="cat">${p.catLabel}</span><h3>${p.name}</h3><p class="spec">${p.spec}${p.battery?` Bateria de ${p.battery} h.`:" Ligada na tomada ()."}</p>
+ <p class="price">${BRL(p.price)}<s>${BRL(p.old)}</s></p><p class="inst">10x de ${BRL(p.price/10)} sem juros ()</p>
+ <button type="button" class="add" data-add="${p.id}">Adicionar à sacola</button></article>`;}).join("")
+ :`<div class="empty">${state.filter==="favoritos"?"Você ainda não favoritou nada. Toque no ♥ de um produto para guardar aqui.":"Nenhum produto encontrado para esse filtro/busca."} <button type="button" id="clearFilters" style="color:#c2410c;font-weight:800">Limpar filtros</button></div>`;
+ document.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>addToBag(PRODUCTS.find(x=>x.id===b.dataset.add)));
+ document.querySelectorAll("[data-fav]").forEach(b=>b.onclick=()=>toggleFav(b.dataset.fav));
+ const cf=$("clearFilters");if(cf)cf.onclick=()=>{state.query="";$("search").value="";setFilter("todos",false);};
+ $("favCount").textContent=state.favs.size;
+ attachTilt();
+}
+function syncChips(){
+ document.querySelectorAll("[data-filter]").forEach(ch=>ch.classList.toggle("active",ch.dataset.filter===state.filter));
+ document.querySelectorAll("[data-cat]").forEach(c=>c.classList.toggle("active",c.dataset.cat===state.filter));
+}
+function toggleFav(id){
+ const p=PRODUCTS.find(x=>x.id===id);
+ if(state.favs.has(id)){state.favs.delete(id);toast(p.name+" saiu dos favoritos");}
+ else{state.favs.add(id);toast(p.name+" favoritado ♥");}
+ renderGrid();
+}
+/* Sacola */
+function addToBag(p){
+ const found=state.bag.find(i=>i.id===p.id);
+ if(found)found.qty++;else state.bag.push({id:p.id,name:p.name+" ("+p.catLabel+")",price:p.price,qty:1,kind:p.kind,pal:p.pal});
+ renderBag();toast(p.name+" entrou na sacola ✓");
+}
+function bagTotals(){
+ const sub=state.bag.reduce((s,i)=>s+i.price*i.qty,0);
+ const ship=sub===0?0:(sub>=399?0:24.9);
+ return{sub,ship,total:sub+ship,count:state.bag.reduce((s,i)=>s+i.qty,0)};
+}
+function renderBag(){
+ const t=bagTotals();
+ $("bagCount").textContent=t.count;
+ $("drawerCount").textContent=t.count?`(${t.count} ${t.count===1?"item":"itens"})`:"";
+ $("bagItems").innerHTML=state.bag.length?state.bag.map((i,idx)=>`<div class="bag-item">
+ <div class="thumb">${artFor(i.kind,i.pal)}</div>
+ <div><b>${i.name}</b><span>${BRL(i.price)} </span>
+ <div class="qty"><button type="button" data-dec="${idx}" aria-label="Diminuir">−</button><b>${i.qty}</b><button type="button" data-inc="${idx}" aria-label="Aumentar">+</button></div>
+ <button type="button" class="remove" data-rem="${idx}">Remover</button></div>
+ <b>${BRL(i.price*i.qty)}</b></div>`).join("")
+ :`<p style="color:var(--muted);line-height:1.6">Sua sacola está vazia. Escolha um produto nos destaques ou pelas categorias.</p>`;
+ const msg=encodeURIComponent("Olá, Estúdio Rick Digital! Montei esta sacola na Onda Tech:\n"+
+ state.bag.map(i=>`• ${i.qty}x ${i.name} — ${BRL(i.price*i.qty)}`).join("\n")+
+ `\nSubtotal: ${BRL(t.sub)}\nFrete: ${t.ship===0?"grátis":BRL(t.ship)}\nTotal: ${BRL(t.total)}\nQuero um site/loja assim para o meu negócio!`);
+ $("bagFoot").innerHTML=state.bag.length?`
+ <div><span>Subtotal </span><b>${BRL(t.sub)}</b></div>
+ <div><span>Frete ${t.ship===0?"(grátis ≥ R$ 399)":""}</span><b>${t.ship===0?"Grátis":BRL(t.ship)}</b></div>
+ <div class="total"><span>Total </span><b>${BRL(t.total)}</b></div>
+ <a class="checkout" href="https://wa.me/5511989426415?text=${msg}" target="_blank" rel="noopener">Finalizar pelo WhatsApp →</a>
+ <p class="note">: finalize pelo WhatsApp com Pix ou cartão.</p>`
+ :`<p class="note">Frete grátis em pedidos a partir de R$ 399.</p>`;
+ document.querySelectorAll("[data-inc]").forEach(b=>b.onclick=()=>{state.bag[+b.dataset.inc].qty++;renderBag();});
+ document.querySelectorAll("[data-dec]").forEach(b=>b.onclick=()=>{const i=state.bag[+b.dataset.dec];i.qty--;if(i.qty<1)state.bag.splice(+b.dataset.dec,1);renderBag();});
+ document.querySelectorAll("[data-rem]").forEach(b=>b.onclick=()=>{state.bag.splice(+b.dataset.rem,1);renderBag();});
+}
+function openBag(o){$("drawer").classList.toggle("open",o);$("scrim").classList.toggle("on",o);}
+$("openBag").onclick=()=>openBag(true);
+$("closeBag").onclick=()=>openBag(false);
+$("scrim").onclick=()=>openBag(false);
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape")openBag(false);
+ if(e.key==="ArrowLeft")goSlide(state.slide-1);
+ if(e.key==="ArrowRight")goSlide(state.slide+1);
+});
+document.querySelectorAll("[data-filter]").forEach(ch=>ch.onclick=()=>setFilter(ch.dataset.filter,false));
+$("search").addEventListener("input",e=>{state.query=e.target.value;renderGrid();});
+$("sort").addEventListener("change",e=>{state.sort=e.target.value;renderGrid();});
+/* Premium: tilt, parallax leve, reveal */
+function attachTilt(){
+ if(reduced||matchMedia("(hover: none)").matches)return;
+ document.querySelectorAll(".tilt").forEach(el=>{
+ el.onmousemove=e=>{const r=el.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(850px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-3px)`;};
+ el.onmouseleave=()=>{el.style.transform="";};
+ });
+}
+function attachStageTilt(){
+ if(reduced||matchMedia("(hover: none)").matches)return;
+ const stage=$("stage");if(!stage)return;
+ stage.onmousemove=e=>{const r=stage.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;stage.style.transform=`perspective(1050px) rotateY(${x*7}deg) rotateX(${-y*7}deg)`;};
+ stage.onmouseleave=()=>{stage.style.transform="";};
+}
+if(!reduced&&matchMedia("(hover: hover)").matches){
+ addEventListener("scroll",()=>{const y=Math.min(scrollY,600);const hero=$("hero");if(hero)hero.style.backgroundPosition=`0 ${y*0.06}px`;},{passive:true});
+}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.08});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+renderSlide();restartAuto();renderGrid();renderBag();attachTilt();
+</script>
+
+<script>
+/* Elevação premium: header, stagger e parallax leve */
+(function(){var rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var hd=document.querySelector("header");var tick=false;
+function onScroll(){if(tick)return;tick=true;requestAnimationFrame(function(){tick=false;
+ if(hd)hd.classList.toggle("px-scrolled",scrollY>12);
+ if(!rm){document.querySelectorAll(".px-hero").forEach(function(im){var r=im.parentElement.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){im.style.transform="scale(1.12) translateY("+((r.top+r.height/2-innerHeight/2)*-.045)+"px)";}});}});}
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+function stagger(root){(root||document).querySelectorAll(".prod,.cabin").forEach(function(el,i){el.style.setProperty("--pxd",i%8);});}
+stagger();new MutationObserver(function(m){m.forEach(function(x){x.addedNodes.forEach(function(n){if(n.nodeType===1)stagger(n.parentElement||document);});});}).observe(document.body,{childList:true,subtree:true});
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});}
+else{document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in");});}})();
+</script>
+</body>
+</html>
