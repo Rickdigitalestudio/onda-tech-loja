@@ -1,21 +1,21 @@
-# Onda Tech — loja conceito de áudio e tecnologia
+# Onda Tech — Site 3D 360° com scroll
 
-Loja **clara creme/azul-marinho/laranja de áudio**, inspirada na referência 0027 do plano de sites do Estúdio Rick Digital. Marca, textos, produtos, especificações e preços são próprios e de **demonstração** (conceito/modelo) — sem copiar a marca nem os produtos da referência.
+Onda Tech em 3D 360°: loja de áudio e tecnologia com slides, categorias que filtram a vitrine, favoritos, busca, ordenação e sacola funcional. Projeto do Estúdio Rick Digital — Sites que Vendem.
 
-**URL prevista:** https://rickdigitalestudio.github.io/onda-tech-loja/
+**🔗 Site ao vivo:** https://rickdigitalestudio.github.io/onda-tech-loja/
 
-## O que funciona
-- Hero com 3 slides funcionais (headphone, buds e caixa de som): setas, pontos, setas do teclado, avanço automático com pausa ao passar o rato e CTA que filtra a vitrine
-- Categorias em cartões (headphones/in-ear/caixas/gaming) que filtram a vitrine e rolam até ela
-- Vitrine de 8 produtos demo de áudio/tech com busca sem acento e ordenação (preço/bateria)
-- Favoritos com coração, contador no cabeçalho e filtro "♥ Favoritos"
-- Sacola lateral (gaveta): quantidades, remover, frete demo (grátis acima de R$ 399) e total; finalizar pelo WhatsApp (11) 98942-6415 com resumo
-- Premium: headphone SVG sobre forma laranja orgânica animada e pedestal, tilt 3D, brilho nos cards, reveal ao rolar, parallax leve e microinterações; tudo respeita `prefers-reduced-motion` e desliga tilt em ecrãs touch
+## A experiência
 
-## Estrutura
-- `index.html` — ficheiro único autocontido (CSS+JS inline, Google Fonts Inter/Sora, produtos em SVG, sem imagens externas)
-- `cover.svg` — capa 1200×630 (og:image / card do portfólio)
-- `sitemap.xml`, `robots.txt`
+Diorama 3D em corte atrás de toda a página: arraste para girar 360°, role a página e a câmera voa para o ponto certo de cada seção. Hotspots numerados, pontinhos de navegação, barra de progresso e Tour 3D guiado — tudo pensado primeiro para o celular.
 
-Conceito criado pelo **Estúdio Rick Digital — Sites que Vendem**.
-Portfólio: https://rickdigitalestudio.github.io/profissional-rickdutra/
+## Recursos
+
+8 produtos de áudio e tecnologia por categorias, com sacola e frete grátis acima de R$ 399. Conteúdo preservado do site original, com painéis bem opacos para leitura em qualquer ângulo da câmera.
+
+## Tecnologia
+
+HTML, CSS e JavaScript com Three.js (WebGL), SEO técnico completo (canonical, Open Graph, Twitter Cards, JSON-LD, robots.txt e sitemap.xml) e fallback fotográfico se o WebGL não estiver disponível.
+
+---
+
+Criado pelo **Estúdio Rick Digital — Sites que Vendem** · WhatsApp [(11) 98942-6415](https://wa.me/5511989426415) · [Portfólio](https://rickdigitalestudio.github.io/profissional-rickdutra/)
